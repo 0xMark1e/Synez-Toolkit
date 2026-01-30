@@ -33,6 +33,7 @@
     <ElectronStandaloneExe Include="../electron-ui-build/Synez-Toolkit-UI.exe" />
     <InstallerBatchFiles Include="../installers/**/*.bat" />
     <InstallerPs1 Include="../installers/*.ps1" />
+    <TweaksFiles Include="../tweaks/**/*" />
   </ItemGroup>
 
   <Target Name="CopyElectronUI" AfterTargets="Publish">
@@ -43,5 +44,7 @@
     <!-- Copy installer batch scripts to Synez Files -->
     <Copy SourceFiles="@(InstallerBatchFiles)" DestinationFolder="$(PublishDir)Synez Files\installers\%(RecursiveDir)" />
     <Copy SourceFiles="@(InstallerPs1)" DestinationFolder="$(PublishDir)Synez Files\installers\" />
+    <!-- Copy tweaks (installer .url files, fixes, cleanup, configs) to Synez Files -->
+    <Copy SourceFiles="@(TweaksFiles)" DestinationFolder="$(PublishDir)Synez Files\tweaks\%(RecursiveDir)" />
   </Target>
 </Project>
