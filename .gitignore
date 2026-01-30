@@ -1,0 +1,81 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+.vscode/
+
+# Node modules
+node_modules/
+electron/node_modules/
+
+# Electron build
+dist/
+build/
+electron-ui-build/
+
+# Communication files (runtime)
+communication/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+
+# Electron
+*.log
+.DS_Store
+
+# Installer test results (upload separately if needed)
+installers/installer-test-results/
+
+# Release zip (upload to GitHub Release, don't commit)
+Synez-Files.zip
+
+# Temporary/junk files
+*.tmp
+nul
+*.tmp.*
+
+# Claude Code (optional - remove if you want to track these)
+.claude/

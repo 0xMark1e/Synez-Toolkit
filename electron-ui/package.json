@@ -1,0 +1,46 @@
+{
+  "name": "synez-toolkit",
+  "version": "1.0.0",
+  "description": "Synez Toolkit - Mini Version",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder --win --x64",
+    "build:portable": "electron-builder --win portable --x64"
+  },
+  "keywords": [],
+  "author": "Synez",
+  "license": "Proprietary",
+  "devDependencies": {
+    "electron": "^28.1.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.synez.toolkit",
+    "productName": "Synez Toolkit",
+    "compression": "maximum",
+    "directories": {
+      "output": "../electron-ui-build"
+    },
+    "files": [
+      "**/*",
+      "!dist/**",
+      "!../electron-ui-build/**",
+      "!node_modules/.cache/**"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": "x64"
+        }
+      ],
+      "icon": "icon.png",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "Synez-Toolkit-UI.exe"
+    }
+  }
+}
